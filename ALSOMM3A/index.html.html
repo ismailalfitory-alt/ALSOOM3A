@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>صفحة الروابط</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1: #0f172a;
+      --bg2: #071133;
+      --card: rgba(255,255,255,0.06);
+      --glass: rgba(255,255,255,0.06);
+      --accent: linear-gradient(135deg,#ff7a18,#af002d 50%,#319197 100%);
+      --white: #ffffff;
+      --muted: rgba(255,255,255,0.75);
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:'Inter',system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+      background: radial-gradient(1000px 600px at 10% 10%, rgba(49,145,151,0.12), transparent),
+                  radial-gradient(800px 500px at 90% 90%, rgba(255,122,24,0.06), transparent),
+                  linear-gradient(180deg,var(--bg1),var(--bg2));
+      color:var(--white);
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      padding:32px 16px;
+    }
+
+    header{
+      width:100%;
+      max-width:900px;
+      text-align:center;
+      margin-top:8px;
+      margin-bottom:24px;
+    }
+    .name{
+      font-size:clamp(20px,4.5vw,44px);
+      font-weight:700;
+      letter-spacing:0.6px;
+      background:var(--accent);
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+      padding:6px 12px;
+      display:inline-block;
+    }
+    .subtitle{
+      margin-top:6px;
+      color:var(--muted);
+      font-weight:400;
+      font-size:14px;
+    }
+
+    main{
+      flex:1 0 auto;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      width:100%;
+    }
+
+    .card{
+      width:100%;
+      max-width:720px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      border-radius:20px;
+      padding:28px;
+      box-shadow:0 10px 30px rgba(2,6,23,0.6);
+      backdrop-filter: blur(8px) saturate(120%);
+      border:1px solid rgba(255,255,255,0.04);
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:20px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:18px;
+      width:100%;
+    }
+
+    .btn{
+      background:var(--card);
+      border-radius:14px;
+      padding:18px 12px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      text-decoration:none;
+      transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+      color:var(--white);
+      min-height:116px;
+      box-shadow:0 6px 18px rgba(2,6,23,0.45);
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    .btn:hover{ transform:translateY(-6px) scale(1.02); box-shadow:0 18px 36px rgba(2,6,23,0.6); }
+    .btn .icon{ width:48px; height:48px; display:flex; align-items:center; justify-content:center; }
+    .btn .label{ font-size:14px; font-weight:600; color:var(--muted); }
+
+    .instagram{ background: linear-gradient(135deg,#f58529,#dd2a7b 40%,#515bd4 80%); color:white; }
+    .snapchat{ background: #fffc00; color:#101010; }
+    .telegram{ background: linear-gradient(180deg,#0098d8,#37aee2); color:white; }
+    .tiktok{ background: linear-gradient(180deg,#010101 0%, #1c1c1c 100%); color:white; }
+
+    .note{ font-size:12px; color:rgba(255,255,255,0.6); margin-top:6px; }
+
+    @media (max-width:640px){
+      .grid{ grid-template-columns:repeat(2,1fr); }
+      .btn{ min-height:110px; padding:14px; }
+    }
+
+    footer{ margin-top:18px; color:rgba(255,255,255,0.5); font-size:13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="name">اسماعيل الفيتوري</div>
+    <div class="subtitle">إختَرتُ نَفسِي وَالنُفُوسْ عَزِيزَة</div>
+  </header>
+
+  <main>
+    <section class="card">
+      <div class="grid">
+        <a class="btn instagram" href="https://www.instagram.com/obxxda?igsh=bjQwY2V5ZGRzbmZ2" target="_blank">
+          <div class="icon">📸</div>
+          <div class="label">Instagram</div>
+        </a>
+        <a class="btn snapchat" href="https://www.snapchat.com/add/alsoom3a?share_id=_mIwprocyCo&locale=ar-EG-u-nu-latn" target="_blank">
+          <div class="icon">👻</div>
+          <div class="label">Snapchat</div>
+        </a>
+        <a class="btn telegram" href="https://t.me/OBX7X" target="_blank">
+          <div class="icon">✈️</div>
+          <div class="label">Telegram</div>
+        </a>
+        <a class="btn tiktok" href="https://www.tiktok.com/@xcvc_x?_t=ZM-90qjuvR6EPI&_r=1" target="_blank">
+          <div class="icon">🎵</div>
+          <div class="label">TikTok</div>
+        </a>
+      </div>
+      <div class="note"></div>
+    </section>
+  </main>
+
+  <footer>PY: OBX7X</footer>
+</body>
+</html>
